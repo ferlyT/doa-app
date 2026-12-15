@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Penghafal Doa",
+    "slug": "penghafal-doa",
+    "version": "1.0.0",
+    "scheme": "penghafal-doa",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["android", "ios"],
+    "android": {
+      "package": "com.doa.memorizer",
+      "compileSdkVersion": 35,
+      "targetSdkVersion": 35,
+      "blockedPermissions": [
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.doa.memorizer",
+      "supportsTablet": true
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-font",
+      [
+        "expo-audio",
+        {
+          "enableBackgroundPlayback": true,
+          "recordAudioAndroid": false,
+          "enableBackgroundRecording": false
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Izinkan kamera untuk memindai teks doa dari buku atau poster."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Izinkan memilih foto doa dari galeri."
+        }
+      ]
+    ]
+  }
+}
